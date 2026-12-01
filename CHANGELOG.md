@@ -5,6 +5,8 @@ der API ohne Ankündigung möglich. Docker-Images tragen dieselben Tags wie die 
 
 ## [Unreleased]
 
+## [1.2.1] – 2026-12-01
+
 ### App
 - Fotoansicht: lange Beschreibungen zeigen «Mehr» und lassen sich aufklappen; vorher wurden sie nach drei Zeilen ohne
   Hinweis abgeschnitten, wenn der Text an einem Zeilenumbruch endete

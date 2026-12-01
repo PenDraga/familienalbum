@@ -52,9 +52,7 @@ const listing = {
     'Wer einen Server betreibt, ist dessen Admin und lädt die Familie per Link ein. Es gibt bewusst keine öffentliche Registrierung. Beim ersten Start wird die Adresse des eigenen Servers eingetragen.',
   ].join('\n'),
   whatsNew: [
-    'Fotobuch: aus gewählten Monaten ein druckfertiges PDF erstellen – mit Assistent, Seitenkontrolle, Ausschnitt und Zoom pro Foto, für jeden Fotobuch-Anbieter mit PDF-Upload.',
-    'Beschreibung gleich beim Hochladen eingeben, auch für mehrere Fotos auf einmal.',
-    '«Passwort vergessen?» im Login (wenn der Server E-Mail versenden kann).',
+    'Lange Beschreibungen in der Fotoansicht lassen sich mit «Mehr» aufklappen – vorher wurden sie nach drei Zeilen ohne Hinweis abgeschnitten.',
   ].join('\n'),
   copyright: env.ASC_COPYRIGHT,
   // Rückblick-Musik von Kevin MacLeod (CC BY 4.0) ist Drittinhalt mit Nutzungsrecht
@@ -94,9 +92,7 @@ const EN = {
     'Whoever runs a server is its admin and invites the family by link. There is deliberately no public sign-up. On first launch you enter the address of your own server.',
   ].join('\n'),
   whatsNew: [
-    'Photo book: turn selected months into a print-ready PDF – with a wizard, page review, crop and zoom per photo, for any photo book printer that accepts PDF uploads.',
-    'Add a description right when uploading, also for several photos at once.',
-    '"Forgot password?" on the sign-in screen (if the server can send e-mail).',
+    'Long descriptions in the photo view can now be expanded with "More" – before, they were cut off after three lines without any hint.',
   ].join('\n'),
   betaDescription: 'Private, self-hosted family album: photos, videos, comments and recap videos. To sign in you need the server address and an invitation link from your album admin.',
 };
