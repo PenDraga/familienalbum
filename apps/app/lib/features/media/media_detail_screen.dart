@@ -19,6 +19,7 @@ import 'media_info_sheet.dart';
 import 'eager_vertical_drag.dart';
 import 'original/original_saver.dart';
 import 'taken_at_dialog.dart';
+import 'expandable_caption.dart';
 
 /// Vollbild-Ansicht: Wischen zwischen Medien, Zoom, Wischen nach unten zum Schliessen,
 /// Glas-Leisten oben und unten, Hero-Übergang von der Kachel.
@@ -466,7 +467,7 @@ class _MediaDetailScreenState extends ConsumerState<MediaDetailScreen> {
               AnimatedPositioned(
                 duration: const Duration(milliseconds: 220),
                 curve: Curves.easeOutCubic,
-                bottom: _chromeVisible ? 0 : -(padding.bottom + 160),
+                bottom: _chromeVisible ? 0 : -MediaQuery.sizeOf(context).height * 0.7,
                 left: 0,
                 right: 0,
                 child: Glass(
@@ -479,12 +480,8 @@ class _MediaDetailScreenState extends ConsumerState<MediaDetailScreen> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         if (item.caption != null && item.caption!.isNotEmpty) ...[
-                          Text(
-                            item.caption!,
-                            style: const TextStyle(color: Colors.white, fontSize: 15, height: 1.35),
-                            maxLines: 3,
-                            overflow: TextOverflow.ellipsis,
-                          ),
+                          // Pro Foto neu zugeklappt (Key), «Mehr» erscheint nur, wenn der Text länger ist
+                          ExpandableCaption(key: ValueKey('caption-${item.id}'), text: item.caption!),
                           const SizedBox(height: 10),
                         ],
                         Row(

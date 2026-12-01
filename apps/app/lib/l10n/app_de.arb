@@ -595,6 +595,8 @@
   "loginSubtitle": "Eure Fotos und Videos – privat, zu Hause.",
   "mediaBack": "Zurück",
   "mediaCaptionHint": "Was ist hier zu sehen?",
+  "mediaCaptionLess": "Weniger",
+  "mediaCaptionMore": "Mehr",
   "mediaCaptionTitle": "Beschreibung",
   "mediaCommentCount": "{count, plural, =0{Kommentieren} =1{1 Kommentar} other{{count} Kommentare}}",
   "@mediaCommentCount": {

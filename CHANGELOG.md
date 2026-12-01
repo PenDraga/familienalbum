@@ -5,6 +5,10 @@ der API ohne Ankündigung möglich. Docker-Images tragen dieselben Tags wie die 
 
 ## [Unreleased]
 
+### App
+- Fotoansicht: lange Beschreibungen zeigen «Mehr» und lassen sich aufklappen; vorher wurden sie nach drei Zeilen ohne
+  Hinweis abgeschnitten, wenn der Text an einem Zeilenumbruch endete
+
 ### Projekt
 - Lizenz von MIT auf AGPL-3.0 umgestellt (`LICENSE`, `package.json`); Versionen bis 1.2.0 bleiben unter MIT
 

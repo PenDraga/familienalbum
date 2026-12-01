@@ -231,6 +231,8 @@
   "loginSubtitle": "Your photos and videos – private, at home.",
   "mediaBack": "Back",
   "mediaCaptionHint": "What's in this picture?",
+  "mediaCaptionLess": "Less",
+  "mediaCaptionMore": "More",
   "mediaCaptionTitle": "Caption",
   "mediaCommentCount": "{count, plural, =0{Comment} =1{1 comment} other{{count} comments}}",
   "mediaDeleteText": "“{name}” will be removed from the album.",
